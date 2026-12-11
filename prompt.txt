@@ -1,0 +1,1 @@
+build a program that writes one line of at most 199 characters — a Yelp-style review of living with its owner, from the dog's point of view
